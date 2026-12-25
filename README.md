@@ -36,7 +36,7 @@ day[day.platform == "Weibo"].head(10)[["title_zh", "title_en", "best_rank", "hou
 
 Each list is fetched at the start of every hour. A China day's snapshots are folded into one row per topic: its best rank, its peak heat and the hours it was on the list. Titles are translated the morning after (UTC), and the day is added here then. A small number of titles are left out of the English pages and of this dataset (politics, and private people named in a scandal); positions are numbered without gaps after them.
 
-Full days start on 2026-12-14, when all five lists began to be fetched hourly.
+Weibo is hourly from 2026-12-15, the other four lists from 2026-12-19. Earlier files hold fewer snapshots.
 
 ## Live data
 
