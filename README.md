@@ -2,7 +2,7 @@
 
 **What China searched for each day, in English.** The Weibo hot search, Douyin hot list, Zhihu hot list, Bilibili trending and Kuaishou hot list, one CSV per day, every topic with its Chinese title, an English translation, its best rank, peak heat and how many hours it stayed on the list. Every hour's list, with ranks, is in `data/hourly`.
 
-<!-- stats -->12 days, 10,636 rows, 2026-12-14 to 2026-12-25 (China dates). Updated daily.<!-- /stats -->
+<!-- stats -->13 days, 11,969 rows, 2026-12-14 to 2026-12-26 (China dates). Updated daily.<!-- /stats -->
 
 Browse the same days as web pages: [Weibo hot search in English](https://silklinedata.com/weibo-hot-search) · [all five lists by day](https://silklinedata.com/hot-search) · [微博热搜榜每日存档](https://silklinedata.com/zh/weibo-hot-search)
 
@@ -54,9 +54,9 @@ Every hour is there from 2026-12-15 for Weibo and from 2026-12-19 for the other 
 
 The questions follow [Datasheets for Datasets](https://arxiv.org/abs/1803.09010).
 
-**What is left out, and by whom?** We leave some titles out of both sets of files: those about Chinese state leaders, the Party, or the politics of Taiwan, Hong Kong, Xinjiang and Tibet; sexual or graphic content about a private person; and private people named in an accusation, a crime or a scandal. We choose them, title by title, when we translate. This is our choice and says nothing about what a platform removed. **Do not use this dataset to measure political content or censorship.**
+**What is left out, and by whom?** From 2026-12-26 on, nothing is left out. In the days up to 2026-12-25 we left some titles out of both sets of files: those about Chinese state leaders, the Party, or the politics of Taiwan, Hong Kong, Xinjiang and Tibet; sexual or graphic content about a private person; and private people named in an accusation, a crime or a scandal. We chose them, title by title, when we translated. This was our choice and says nothing about what a platform removed. **Do not use this dataset to measure political content or censorship.**
 
-**Can I see where a title was left out?** In the hourly files, usually. Ranks are the platform's own, so a missing rank in an hour is a title we left out or a second entry with the same title. In the daily files `position` is numbered without gaps.
+**Can I see where a title was left out?** For the days up to 2026-12-25, in the hourly files, usually. Ranks are the platform's own, so a missing rank in an hour is a title we left out (up to 2026-12-25) or a second entry with the same title. In the daily files `position` is numbered without gaps.
 
 **Why did a topic leave a list?** We cannot tell. Fading interest, ranking rules and removal look the same here.
 

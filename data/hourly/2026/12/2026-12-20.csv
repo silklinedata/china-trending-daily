@@ -1,7 +1,9 @@
 date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,00:00,Weibo,1,2381684,白小纯直播,Bai Xiaochun livestream
 2026-12-20,00:00,Weibo,2,1029818,奶奶床上铺了32层床单,Grandma's bed had 32 layers of bedsheets
+2026-12-20,00:00,Weibo,3,980930,中央农村工作会议三大信号,Three major signals from the Central Rural Work Conference
 2026-12-20,00:00,Weibo,4,936545,笔记本电脑价格涨疯了商家愁死了,Laptop prices have gone crazy and sellers are worried sick
+2026-12-20,00:00,Weibo,5,923857,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,00:00,Weibo,6,920035,白小纯输了,Bai Xiaochun lost
 2026-12-20,00:00,Weibo,7,754278,兰香如故一晚拿了8个奖,"Lan Xiang Ru Gu (a title, kept in pinyin) wins 8 awards in one night"
 2026-12-20,00:00,Weibo,8,495296,章莹颖男友讲述遗体搜寻受阻原因,Zhang Yingying's boyfriend explains why the search for her remains was blocked
@@ -167,6 +169,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,00:00,Bilibili,39,703592,拉宏桑走到欧洲了,Lahong-san has walked to Europe
 2026-12-20,00:00,Bilibili,40,665719,荣梓杉案件梳理,Rong Zishan case summary
 2026-12-20,00:00,Bilibili,41,590729,博后用AI研究密码学被封号,Postdoc's account banned for using AI to study cryptography
+2026-12-20,00:00,Bilibili,42,569542,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,00:00,Bilibili,43,566113,复联5全剧透激情吐槽,Full-spoiler passionate rant on Avengers 5
 2026-12-20,00:00,Bilibili,44,552366,火影手游赛事志乃初爆料,Naruto mobile tournament Shino first reveal
 2026-12-20,00:00,Bilibili,45,550836,燕云十六声姑苏版本PV,Where Winds Meet Gusu version PV
@@ -206,6 +209,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,00:00,Kuaishou,29,9649442,香港一男子坠海身亡,Hong Kong man dies after falling into the sea
 2026-12-20,00:00,Kuaishou,30,9635577,小熊翻唱,Little Bear cover
 2026-12-20,00:00,Kuaishou,31,9564632,石宇奇逆转羽毛球机器人,Shi Yuqi comes back to beat badminton robot
+2026-12-20,00:00,Kuaishou,32,9538742,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,00:00,Kuaishou,33,9512228,军事专家警告日本右翼勿冒险,Military expert warns Japan's right wing not to take risks
 2026-12-20,00:00,Kuaishou,34,9490092,章莹颖男友10年未成家,Zhang Yingying's boyfriend still unmarried after 10 years
 2026-12-20,00:00,Kuaishou,35,9460641,大雪里的河南速度,Henan's speed in heavy snow
@@ -225,9 +229,11 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,00:00,Kuaishou,49,9112447,考研首日母亲轻抚女儿脸,Mother gently strokes daughter's face on first day of postgraduate exam
 2026-12-20,01:00,Weibo,1,1449172,白小纯输了,Bai Xiaochun lost
 2026-12-20,01:00,Weibo,2,582983,兰香如故一晚拿了8个奖,"Lan Xiang Ru Gu (a title, kept in pinyin) wins 8 awards in one night"
+2026-12-20,01:00,Weibo,3,460163,中央农村工作会议三大信号,Three major signals from the Central Rural Work Conference
 2026-12-20,01:00,Weibo,4,457768,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
 2026-12-20,01:00,Weibo,5,447073,笔记本电脑价格涨疯了商家愁死了,Laptop prices have gone crazy and sellers are worried sick
 2026-12-20,01:00,Weibo,6,445072,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
+2026-12-20,01:00,Weibo,7,429537,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,01:00,Weibo,8,322769,金鹅荣誉没有尚公主,"Golden Goose honors left out Shang Gongzhu (a title, kept in pinyin)"
 2026-12-20,01:00,Weibo,9,244384,章莹颖男友讲述遗体搜寻受阻原因,Zhang Yingying's boyfriend explains why the search for her remains was blocked
 2026-12-20,01:00,Weibo,10,231493,奶奶床上铺了32层床单,Grandma's bed had 32 layers of bedsheets
@@ -282,6 +288,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,01:00,Zhihu,9,2010000,给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？,"Give each ancient soldier one 550 ml bottle of water, a can of Red Bull or a tub of instant noodles a day. Which would boost the army most?"
 2026-12-20,01:00,Zhihu,10,1960000,小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？,"Primary school students write ""I was reborn"" in essays. What to make of this, and how might short dramas affect minors?"
 2026-12-20,01:00,Zhihu,11,1910000,网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？,Netizens filmed penguins at Harbin Polar Park shaking nonstop. Is it the cold? Why do penguins shiver?
+2026-12-20,01:00,Zhihu,12,1700000,如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, so what reason is there not to sell chips to the country that produces them""?"
 2026-12-20,01:00,Zhihu,13,1640000,如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？,What to make of Nobel laureate David Baker using AI to check his lab's papers and finding 4 with problems?
 2026-12-20,01:00,Zhihu,14,1620000,胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？,"Pang Dong Lai says the Kabeinuo shampoo brand and quality are fine and it was pulled over pricing and brand marketing. Is that so, and what happens next?"
 2026-12-20,01:00,Zhihu,15,1610000,如何评价 Anthropic 公司发布的编程语言 Rattle？,"How to rate Rattle, the programming language released by Anthropic?"
@@ -388,6 +395,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,01:00,Bilibili,37,555144,Knight直播看LPL纪录片,Knight watches LPL documentary on stream
 2026-12-20,01:00,Bilibili,38,537783,荣梓杉案件梳理,Rong Zishan case summary
 2026-12-20,01:00,Bilibili,39,534690,2026年度内娱演技大赏,2026 Chinese entertainment acting awards
+2026-12-20,01:00,Bilibili,40,515580,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,01:00,Bilibili,41,484493,石宇奇击败机器人,Shi Yuqi beats robot
 2026-12-20,01:00,Bilibili,42,483328,火影手游赛事志乃初爆料,Naruto mobile tournament Shino first reveal
 2026-12-20,01:00,Bilibili,43,483203,IG新阵容明年能走多远,How far can IG's new lineup go next year?
@@ -449,7 +457,9 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,01:00,Kuaishou,49,9477151,刘力扬不敢给许飞厉娜点赞,Liu Liyang doesn't dare like Xu Fei and Li Na's posts
 2026-12-20,02:00,Weibo,1,835346,白小纯输了,Bai Xiaochun lost
 2026-12-20,02:00,Weibo,2,492661,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
+2026-12-20,02:00,Weibo,3,410161,中央农村工作会议三大信号,Three major signals from the Central Rural Work Conference
 2026-12-20,02:00,Weibo,4,408983,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
+2026-12-20,02:00,Weibo,5,385092,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,02:00,Weibo,6,363524,唐艺昕瘦成这样了礼服还勒,Tang Yixin is this thin and her gown is still tight
 2026-12-20,02:00,Weibo,7,296569,兰香如故一晚拿了8个奖,"Lan Xiang Ru Gu (a title, kept in pinyin) wins 8 awards in one night"
 2026-12-20,02:00,Weibo,8,249692,笔记本电脑价格涨疯了商家愁死了,Laptop prices have gone crazy and sellers are worried sick
@@ -501,6 +511,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,02:00,Zhihu,4,2570000,如何评价《复仇者联盟 5》中刘思慕饰演的尚气？,How to rate Shang-Chi played by Simu Liu in Avengers 5?
 2026-12-20,02:00,Zhihu,5,2400000,正常城市通勤，一个月400-500的油费，有必要换电车吗？,"With normal city commuting and 400-500 yuan a month on fuel, is it worth switching to an EV?"
 2026-12-20,02:00,Zhihu,6,2320000,英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？,"UK Prime Minister Burnham proposes abolishing the nearly 700-year-old House of Lords and the royals make a rare statement. Can he do it, and will constitutional monarchy be affected?"
+2026-12-20,02:00,Zhihu,7,2240000,如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, so what reason is there not to sell chips to the country that produces them""?"
 2026-12-20,02:00,Zhihu,8,2130000,如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？,"How to assess netizens' claims that ""Zhao Yiming Snacks"" makes store staff pay out of pocket for unsold near-expiry goods?"
 2026-12-20,02:00,Zhihu,9,2020000,给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？,"Give each ancient soldier one 550 ml bottle of water, a can of Red Bull or a tub of instant noodles a day. Which would boost the army most?"
 2026-12-20,02:00,Zhihu,10,1960000,小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？,"Primary school students write ""I was reborn"" in essays. What to make of this, and how might short dramas affect minors?"
@@ -606,6 +617,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,02:00,Bilibili,31,440846,复联5全剧透激情吐槽,Full-spoiler passionate rant on Avengers 5
 2026-12-20,02:00,Bilibili,32,438743,Knight直播看LPL纪录片,Knight watches LPL documentary on stream
 2026-12-20,02:00,Bilibili,33,434331,在B站就能玩到的搜打撤,Extraction shooters you can play right on Bilibili
+2026-12-20,02:00,Bilibili,34,425265,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,02:00,Bilibili,35,420446,韩立被困血罗罩,Han Li trapped in the Blood Luo Shield
 2026-12-20,02:00,Bilibili,36,393115,荣梓杉案件梳理,Rong Zishan case summary
 2026-12-20,02:00,Bilibili,37,390430,毛不易许飞滚滚红尘宿命感拉满,"Mao Buyi and Xu Fei's ""Gun Gun Hong Chen"" is full of fate"
@@ -638,6 +650,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,02:00,Kuaishou,14,10477692,安徽一屋顶积雪如瀑布滑落,Snow slides off a roof in Anhui like a waterfall
 2026-12-20,02:00,Kuaishou,15,10436261,刘德华公开朱丽倩结婚油画,Andy Lau reveals wedding oil painting with Carol Chu
 2026-12-20,02:00,Kuaishou,16,10434667,剑桥校长被控存在不正当师生关系,Cambridge vice-chancellor accused of an improper relationship with a student
+2026-12-20,02:00,Kuaishou,17,10406193,白英任辽宁省委宣传部部长,Bai Ying appointed head of the Publicity Department of the Liaoning Provincial Party Committee
 2026-12-20,02:00,Kuaishou,18,10382405,哈尔滨雪博会悟空归来,Wukong returns at Harbin Snow Expo
 2026-12-20,02:00,Kuaishou,19,10358390,导演魏东去世享年58岁,Director Wei Dong dies at 58
 2026-12-20,02:00,Kuaishou,20,10337473,印尼13岁男孩踢球遭雷击,13-year-old Indonesian boy struck by lightning while playing football
@@ -671,6 +684,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,02:00,Kuaishou,48,9570199,Ella贵阳开唱表白歌迷,Ella sings in Guiyang and confesses love to fans
 2026-12-20,02:00,Kuaishou,49,9550157,苏林回顾抗法史铭记中国支持,To Lam recalls the war against France and remembers China's support
 2026-12-20,03:00,Weibo,1,355981,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
+2026-12-20,03:00,Weibo,2,172499,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,03:00,Weibo,3,136540,中国在G20发出强音,China speaks out strongly at the G20
 2026-12-20,03:00,Weibo,4,135237,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
 2026-12-20,03:00,Weibo,5,132922,白小纯输了,Bai Xiaochun lost
@@ -722,6 +736,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,03:00,Zhihu,1,3520000,博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？,A blogger claimed to donate 1 million yuan to the Gansu disaster area but actually gave only 0.1 yuan and has been administratively detained. What other legal liability will he face?
 2026-12-20,03:00,Zhihu,2,2910000,“004型航母”会成为全球史上最大战舰吗？,"Will the ""Type 004 carrier"" become the largest warship in history?"
 2026-12-20,03:00,Zhihu,3,2710000,怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？,"What to make of DeepSeek responding to benchmark runs with Claude Code, saying it will never only fit its own products like some models?"
+2026-12-20,03:00,Zhihu,4,2670000,如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, so what reason is there not to sell chips to the country that produces them""?"
 2026-12-20,03:00,Zhihu,5,2500000,正常城市通勤，一个月400-500的油费，有必要换电车吗？,"With normal city commuting and 400-500 yuan a month on fuel, is it worth switching to an EV?"
 2026-12-20,03:00,Zhihu,6,2340000,如何评价《复仇者联盟 5》中刘思慕饰演的尚气？,How to rate Shang-Chi played by Simu Liu in Avengers 5?
 2026-12-20,03:00,Zhihu,7,1890000,给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？,"Give each ancient soldier one 550 ml bottle of water, a can of Red Bull or a tub of instant noodles a day. Which would boost the army most?"
@@ -833,6 +848,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,03:00,Bilibili,34,347075,如何评价考研英语一难度,How to rate the difficulty of postgraduate exam English I?
 2026-12-20,03:00,Bilibili,35,341909,Knight直播看LPL纪录片,Knight watches LPL documentary on stream
 2026-12-20,03:00,Bilibili,36,328211,韩立被困血罗罩,Han Li trapped in the Blood Luo Shield
+2026-12-20,03:00,Bilibili,37,323140,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,03:00,Bilibili,38,295977,荣梓杉案件梳理,Rong Zishan case summary
 2026-12-20,03:00,Bilibili,39,291825,考研数学选择题蒙题技巧,Tips for guessing postgraduate math multiple-choice questions
 2026-12-20,03:00,Bilibili,40,285759,AI拒绝解读公开密码学论文,AI refuses to explain public cryptography paper
@@ -879,11 +895,13 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,03:00,Kuaishou,31,9138794,特朗普：中美关系处于最佳水平,Trump: US-China relations are at their best level
 2026-12-20,03:00,Kuaishou,32,9121967,奶奶下葬后爷爷独坐院中,Grandpa sits alone in the yard after grandma's burial
 2026-12-20,03:00,Kuaishou,33,9084197,山东女孩求职反问面试官,Shandong girl turns the questions on her interviewer
+2026-12-20,03:00,Kuaishou,34,9061720,白英任辽宁省委宣传部部长,Bai Ying appointed head of the Publicity Department of the Liaoning Provincial Party Committee
 2026-12-20,03:00,Kuaishou,35,9034667,80岁史泰龙自曝从小缺少母爱,"Stallone, 80, says he lacked a mother's love as a child"
 2026-12-20,03:00,Kuaishou,36,9010061,大衣哥遭黑粉威胁炸演出现场,Brother Sunny threatened by anti-fans with bombing his show
 2026-12-20,03:00,Kuaishou,37,8983582,周杰伦给别人写歌两百多首,Jay Chou has written over 200 songs for others
 2026-12-20,03:00,Kuaishou,38,8936277,李斌穿妻子旗下服饰出席活动,Li Bin wears his wife's clothing brand to an event
 2026-12-20,03:00,Kuaishou,39,8916003,下辈子还要和你成个家,"""In the next life I still want to make a home with you"""
+2026-12-20,03:00,Kuaishou,40,8886589,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,03:00,Kuaishou,41,8865849,金志文还是太权威了,Jin Zhiwen is still too authoritative
 2026-12-20,03:00,Kuaishou,42,8827994,无罪后法院瞒着当事人宣读道歉,Court reads apology without telling the person after acquittal
 2026-12-20,03:00,Kuaishou,43,8799416,鞠婧祎星光大赏路透,Ju Jingyi Starlight Awards leaks
@@ -897,6 +915,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,04:00,Weibo,2,225110,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
 2026-12-20,04:00,Weibo,3,197174,中国在G20发出强音,China speaks out strongly at the G20
 2026-12-20,04:00,Weibo,4,185027,白小纯输了,Bai Xiaochun lost
+2026-12-20,04:00,Weibo,5,96948,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,04:00,Weibo,6,87317,唐艺昕瘦成这样了礼服还勒,Tang Yixin is this thin and her gown is still tight
 2026-12-20,04:00,Weibo,7,68501,兰香如故一晚拿了8个奖,"Lan Xiang Ru Gu (a title, kept in pinyin) wins 8 awards in one night"
 2026-12-20,04:00,Weibo,8,64013,笔记本电脑价格涨疯了商家愁死了,Laptop prices have gone crazy and sellers are worried sick
@@ -942,6 +961,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,04:00,Weibo,48,61373,王俊凯给董子健的生日祝福,Karry Wang's birthday wishes to Dong Zijian
 2026-12-20,04:00,Weibo,49,61366,舔我的人直播火了后把我删了,"""Someone who fawned over me deleted me after their livestream took off"""
 2026-12-20,04:00,Weibo,50,61361,ET5T引领旅行车黄金时代,ET5T leads a golden age for station wagons
+2026-12-20,04:00,Zhihu,1,2900000,如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, so what reason is there not to sell chips to the country that produces them""?"
 2026-12-20,04:00,Zhihu,2,2850000,“004型航母”会成为全球史上最大战舰吗？,"Will the ""Type 004 carrier"" become the largest warship in history?"
 2026-12-20,04:00,Zhihu,3,2780000,博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？,A blogger claimed to donate 1 million yuan to the Gansu disaster area but actually gave only 0.1 yuan and has been administratively detained. What other legal liability will he face?
 2026-12-20,04:00,Zhihu,4,2610000,怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？,"What to make of DeepSeek responding to benchmark runs with Claude Code, saying it will never only fit its own products like some models?"
@@ -1057,6 +1077,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,04:00,Bilibili,35,267755,霍格沃兹东北校区开学典礼,Opening ceremony of Hogwarts Northeast campus
 2026-12-20,04:00,Bilibili,36,264320,2026年度内娱演技大赏,2026 Chinese entertainment acting awards
 2026-12-20,04:00,Bilibili,37,253321,复联5彩蛋有哪些伏笔,What setups are in Avengers 5's Easter eggs?
+2026-12-20,04:00,Bilibili,38,238396,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,04:00,Bilibili,39,233988,韩立被困血罗罩,Han Li trapped in the Blood Luo Shield
 2026-12-20,04:00,Bilibili,40,224324,博后用AI研究密码学被封号,Postdoc's account banned for using AI to study cryptography
 2026-12-20,04:00,Bilibili,41,220991,近期影游离谱事件大赏,Roundup of recent absurd film and game events
@@ -1089,6 +1110,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,04:00,Kuaishou,18,10006159,井迪商演粉丝空等3小时,Fans wait 3 hours in vain at Jing Di's commercial show
 2026-12-20,04:00,Kuaishou,19,9977583,香港一男子坠海身亡,Hong Kong man dies after falling into the sea
 2026-12-20,04:00,Kuaishou,20,9954894,11部剧拿下金鹅挚爱剧集,11 dramas win Golden Goose favorite series
+2026-12-20,04:00,Kuaishou,21,9928613,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,04:00,Kuaishou,22,9899177,下辈子还要和你成个家,"""In the next life I still want to make a home with you"""
 2026-12-20,04:00,Kuaishou,23,9871824,阿德巴约晃倒伊迪,Adebayo breaks Edey's ankles
 2026-12-20,04:00,Kuaishou,24,9846994,黄子韬看徐艺洋跳舞当场害羞,Huang Zitao gets shy watching Xu Yiyang dance
@@ -1107,6 +1129,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,04:00,Kuaishou,37,9503188,特朗普：中美关系处于最佳水平,Trump: US-China relations are at their best level
 2026-12-20,04:00,Kuaishou,38,9473319,日本安保三文件撕下和平伪装,Japan's three security documents tear off the mask of peace
 2026-12-20,04:00,Kuaishou,39,9449060,王冲解读莎拉弹劾案,Wang Chong explains Sara Duterte's impeachment
+2026-12-20,04:00,Kuaishou,40,9422548,白英任辽宁省委宣传部部长,Bai Ying appointed head of the Publicity Department of the Liaoning Provincial Party Committee
 2026-12-20,04:00,Kuaishou,41,9394138,哈尔滨雪博会悟空归来,Wukong returns at Harbin Snow Expo
 2026-12-20,04:00,Kuaishou,42,9361275,金志文还是太权威了,Jin Zhiwen is still too authoritative
 2026-12-20,04:00,Kuaishou,43,9347114,地铁逃生传世仓库,Metro escape: Chuanshi warehouse
@@ -1120,6 +1143,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,05:00,Weibo,2,176882,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
 2026-12-20,05:00,Weibo,3,99220,中国在G20发出强音,China speaks out strongly at the G20
 2026-12-20,05:00,Weibo,4,93834,白小纯输了,Bai Xiaochun lost
+2026-12-20,05:00,Weibo,5,84686,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,05:00,Weibo,6,80346,唐艺昕瘦成这样了礼服还勒,Tang Yixin is this thin and her gown is still tight
 2026-12-20,05:00,Weibo,7,51915,兰香如故一晚拿了8个奖,"Lan Xiang Ru Gu (a title, kept in pinyin) wins 8 awards in one night"
 2026-12-20,05:00,Weibo,8,50004,笔记本电脑价格涨疯了商家愁死了,Laptop prices have gone crazy and sellers are worried sick
@@ -1165,6 +1189,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,05:00,Weibo,48,28274,梁朝伟去看刘德华演唱会,Tony Leung goes to Andy Lau's concert
 2026-12-20,05:00,Weibo,49,28271,男婴身亡涉事母亲怀孕被监视居住,Mother involved in baby boy's death is pregnant and placed under residential surveillance
 2026-12-20,05:00,Weibo,50,28270,南方暴雪大暴雪又来了,Heavy snow and blizzards return to southern China
+2026-12-20,05:00,Zhihu,1,3080000,如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, so what reason is there not to sell chips to the country that produces them""?"
 2026-12-20,05:00,Zhihu,2,2750000,“004型航母”会成为全球史上最大战舰吗？,"Will the ""Type 004 carrier"" become the largest warship in history?"
 2026-12-20,05:00,Zhihu,3,2530000,怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？,"What to make of DeepSeek responding to benchmark runs with Claude Code, saying it will never only fit its own products like some models?"
 2026-12-20,05:00,Zhihu,4,1970000,博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？,A blogger claimed to donate 1 million yuan to the Gansu disaster area but actually gave only 0.1 yuan and has been administratively detained. What other legal liability will he face?
@@ -1281,6 +1306,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,05:00,Bilibili,36,185605,复联5的角色塑造为何突兀,Why does Avengers 5's characterization feel abrupt?
 2026-12-20,05:00,Bilibili,37,182850,生活的锤炼让我变得Q弹爽口,Life's hammering has made me springy and chewy
 2026-12-20,05:00,Bilibili,38,172091,火影手游赛事志乃初爆料,Naruto mobile tournament Shino first reveal
+2026-12-20,05:00,Bilibili,39,170974,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,05:00,Bilibili,40,168681,我们跟毁灭博士拼了吧,Let's go all in against Doctor Doom
 2026-12-20,05:00,Bilibili,41,168241,拉宏桑走到欧洲了,Lahong-san has walked to Europe
 2026-12-20,05:00,Bilibili,42,167688,2026年度内娱演技大赏,2026 Chinese entertainment acting awards
@@ -1317,6 +1343,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,05:00,Kuaishou,23,9966740,老头乐出半挂 下步出飞机,"Elderly scooters now come as semi-trucks, planes next"
 2026-12-20,05:00,Kuaishou,24,9937670,黄子韬看徐艺洋跳舞当场害羞,Huang Zitao gets shy watching Xu Yiyang dance
 2026-12-20,05:00,Kuaishou,25,9915918,范丞丞唱那些年错过的暗恋,"Fan Chengcheng sings ""Those Missed Crushes"""
+2026-12-20,05:00,Kuaishou,26,9888965,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,05:00,Kuaishou,27,9860563,山东女孩求职反问面试官,Shandong girl turns the questions on her interviewer
 2026-12-20,05:00,Kuaishou,28,9839703,下辈子还要和你成个家,"""In the next life I still want to make a home with you"""
 2026-12-20,05:00,Kuaishou,29,9816200,安徽一屋顶积雪如瀑布滑落,Snow slides off a roof in Anhui like a waterfall
@@ -1339,6 +1366,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,05:00,Kuaishou,46,9343241,澳大利亚一鳄鱼追逐浮潜游客,Crocodile chases snorkeling tourists in Australia
 2026-12-20,05:00,Kuaishou,47,9321227,中国可复用火箭何时同一枚再飞,When will a Chinese reusable rocket fly the same booster again?
 2026-12-20,05:00,Kuaishou,48,9300132,特朗普：中美关系处于最佳水平,Trump: US-China relations are at their best level
+2026-12-20,05:00,Kuaishou,49,9278129,白英任辽宁省委宣传部部长,Bai Ying appointed head of the Publicity Department of the Liaoning Provincial Party Committee
 2026-12-20,06:00,Weibo,1,279039,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
 2026-12-20,06:00,Weibo,2,202592,白小纯输了,Bai Xiaochun lost
 2026-12-20,06:00,Weibo,3,155888,中国在G20发出强音,China speaks out strongly at the G20
@@ -1350,6 +1378,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,06:00,Weibo,9,40572,蔚来et5t,NIO ET5T
 2026-12-20,06:00,Weibo,10,40571,骄阳似我,"Jiao Yang Si Wo (a title, kept in pinyin)"
 2026-12-20,06:00,Weibo,11,40570,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
+2026-12-20,06:00,Weibo,12,40570,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,06:00,Weibo,13,40569,脑瘫女孩被帅小伙倒追已结婚怀孕,"Girl with cerebral palsy, pursued by a handsome young man, is now married and pregnant"
 2026-12-20,06:00,Weibo,14,40566,刘思慕第一次参加漫威晚宴没人理,Liu Simu ignored at his first Marvel dinner
 2026-12-20,06:00,Weibo,15,40566,花花输给青稚的原因,Why Huahua lost to Qingzhi
@@ -1388,6 +1417,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,06:00,Weibo,48,26166,给婆婆录293只动物饲养教程,Records care tutorials for 293 animals for mother-in-law
 2026-12-20,06:00,Weibo,49,26164,南方暴雪大暴雪又来了,Heavy snow and blizzards return to southern China
 2026-12-20,06:00,Weibo,50,26161,女子爬山意外找到去世发小坟墓,Woman hiking unexpectedly finds the grave of a late childhood friend
+2026-12-20,06:00,Zhihu,1,3510000,如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, so what reason is there not to sell chips to the country that produces them""?"
 2026-12-20,06:00,Zhihu,2,2660000,“004型航母”会成为全球史上最大战舰吗？,"Will the ""Type 004 carrier"" become the largest warship in history?"
 2026-12-20,06:00,Zhihu,3,2440000,怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？,"What to make of DeepSeek responding to benchmark runs with Claude Code, saying it will never only fit its own products like some models?"
 2026-12-20,06:00,Zhihu,4,1780000,日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？,"A Kansai business delegation of about 80 people will visit Beijing. What signals does this send, and what is worth watching?"
@@ -1510,6 +1540,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,06:00,Bilibili,42,138301,沈腾 我是钢铁侠我摊牌啦,"Shen Teng: ""I'm Iron Man, I'm coming clean"""
 2026-12-20,06:00,Bilibili,43,135754,石宇奇击败机器人,Shi Yuqi beats robot
 2026-12-20,06:00,Bilibili,44,134511,异人之下岚子降维打击了,"Lanzi overwhelms in Yi Ren Zhi Xia (a title, kept in pinyin)"
+2026-12-20,06:00,Bilibili,45,133125,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,06:00,Bilibili,46,132799,博后用AI研究密码学被封号,Postdoc's account banned for using AI to study cryptography
 2026-12-20,06:00,Bilibili,47,132622,全剧透评价复联5为何翻车,Full-spoiler review of why Avengers 5 flopped
 2026-12-20,06:00,Bilibili,48,129642,拉宏桑走到欧洲了,Lahong-san has walked to Europe
@@ -1536,6 +1567,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,06:00,Kuaishou,19,10573416,考研英语,Postgraduate exam English
 2026-12-20,06:00,Kuaishou,20,10546124,10岁娃偷拿1.2万买手机退费遭拒,"10-year-old secretly takes 12,000 yuan to buy a phone, refund refused"
 2026-12-20,06:00,Kuaishou,21,10520071,山东女孩求职反问面试官,Shandong girl turns the questions on her interviewer
+2026-12-20,06:00,Kuaishou,22,10498129,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,06:00,Kuaishou,23,10468187,太子集团资产或收归柬埔寨国有,Prince Group's assets may be nationalized by Cambodia
 2026-12-20,06:00,Kuaishou,24,10444660,黄子韬看徐艺洋跳舞当场害羞,Huang Zitao gets shy watching Xu Yiyang dance
 2026-12-20,06:00,Kuaishou,25,10415292,范丞丞唱那些年错过的暗恋,"Fan Chengcheng sings ""Those Missed Crushes"""
@@ -1566,6 +1598,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,07:00,Weibo,1,651926,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
 2026-12-20,07:00,Weibo,2,481562,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
 2026-12-20,07:00,Weibo,3,371709,中国以自身发展为世界提供新机遇,China offers the world new opportunities through its own development
+2026-12-20,07:00,Weibo,4,135553,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,07:00,Weibo,5,112997,白小纯输了,Bai Xiaochun lost
 2026-12-20,07:00,Weibo,6,109346,唐艺昕瘦成这样了礼服还勒,Tang Yixin is this thin and her gown is still tight
 2026-12-20,07:00,Weibo,7,98629,笔记本电脑价格涨疯了商家愁死了,Laptop prices have gone crazy and sellers are worried sick
@@ -1612,6 +1645,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,07:00,Weibo,48,30930,陈广川 CBA,Chen Guangchuan CBA
 2026-12-20,07:00,Weibo,49,30930,PEL刺激杯单挑王8进4分组,PEL Thrill Cup one-on-one king quarterfinal groups
 2026-12-20,07:00,Weibo,50,30927,宋亚轩刘耀文又去滑雪了,Song Yaxuan and Liu Yaowen went skiing again
+2026-12-20,07:00,Zhihu,1,4270000,如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, so what reason is there not to sell chips to the country that produces them""?"
 2026-12-20,07:00,Zhihu,2,1970000,日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？,"A Kansai business delegation of about 80 people will visit Beijing. What signals does this send, and what is worth watching?"
 2026-12-20,07:00,Zhihu,3,1790000,“004型航母”会成为全球史上最大战舰吗？,"Will the ""Type 004 carrier"" become the largest warship in history?"
 2026-12-20,07:00,Zhihu,4,1530000,怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？,"What to make of DeepSeek responding to benchmark runs with Claude Code, saying it will never only fit its own products like some models?"
@@ -1732,6 +1766,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,07:00,Bilibili,40,135639,生活的锤炼让我变得Q弹爽口,Life's hammering has made me springy and chewy
 2026-12-20,07:00,Bilibili,41,134253,如何评价考研英语一难度,How to rate the difficulty of postgraduate exam English I?
 2026-12-20,07:00,Bilibili,42,128589,从人物和战略重看复联5剧情,Rewatching Avengers 5's story through characters and strategy
+2026-12-20,07:00,Bilibili,43,128128,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,07:00,Bilibili,44,124264,火影手游赛事志乃初爆料,Naruto mobile tournament Shino first reveal
 2026-12-20,07:00,Bilibili,45,111762,近期影游离谱事件大赏,Roundup of recent absurd film and game events
 2026-12-20,07:00,Bilibili,46,110229,雨爱但是冻雨,"Love rain, but freezing rain"
@@ -1759,6 +1794,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,07:00,Kuaishou,18,9776316,导演魏东去世享年58岁,Director Wei Dong dies at 58
 2026-12-20,07:00,Kuaishou,19,9747995,女子放生鱼忘水面结冰,Woman releasing fish forgets the water surface is frozen
 2026-12-20,07:00,Kuaishou,20,9719987,10岁娃偷拿1.2万买手机退费遭拒,"10-year-old secretly takes 12,000 yuan to buy a phone, refund refused"
+2026-12-20,07:00,Kuaishou,21,9692700,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,07:00,Kuaishou,22,9671913,女子卫生巾藏K粉被查获,Woman caught hiding ketamine in sanitary pads
 2026-12-20,07:00,Kuaishou,23,9642042,女儿笑起来太像亡妻,Daughter's smile looks so much like his late wife
 2026-12-20,07:00,Kuaishou,24,9612489,黄子韬看徐艺洋跳舞当场害羞,Huang Zitao gets shy watching Xu Yiyang dance
@@ -1790,10 +1826,12 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,08:00,Weibo,1,1153435,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
 2026-12-20,08:00,Weibo,2,847311,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
 2026-12-20,08:00,Weibo,3,645414,中国以自身发展为世界提供新机遇,China offers the world new opportunities through its own development
+2026-12-20,08:00,Weibo,4,346194,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,08:00,Weibo,5,248966,章莹颖男友讲述遗体搜寻受阻原因,Zhang Yingying's boyfriend explains why the search for her remains was blocked
 2026-12-20,08:00,Weibo,6,241314,睡大觉正在成为一种新型成功学,Sleeping a lot is becoming a new kind of success philosophy
 2026-12-20,08:00,Weibo,7,180472,笔记本电脑价格涨疯了商家愁死了,Laptop prices have gone crazy and sellers are worried sick
 2026-12-20,08:00,Weibo,8,175782,兰香如故一晚拿了8个奖,"Lan Xiang Ru Gu (a title, kept in pinyin) wins 8 awards in one night"
+2026-12-20,08:00,Weibo,9,170323,台舆论称特朗普提中国台湾并非口误,"Taiwan public opinion says Trump's mention of ""China's Taiwan"" was not a slip of the tongue"
 2026-12-20,08:00,Weibo,10,113572,王菲几乎零宣发拿下年度卓越歌手,Faye Wong wins Outstanding Singer of the Year with almost no promotion
 2026-12-20,08:00,Weibo,11,113520,钟丽缇冻得全程捂着肚子,Christy Chung so cold she held her stomach the whole time
 2026-12-20,08:00,Weibo,12,113493,脑瘫女孩被帅小伙倒追已结婚怀孕,"Girl with cerebral palsy, pursued by a handsome young man, is now married and pregnant"
@@ -1835,6 +1873,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,08:00,Weibo,48,60351,负债300万武汉单亲妈妈摆摊卖卤味,Wuhan single mother 3 million in debt sells braised food at a stall
 2026-12-20,08:00,Weibo,49,60197,美联储再度加息预期升温,Expectations of another Fed rate hike rise
 2026-12-20,08:00,Weibo,50,60056,ChatGPT看嘴型猜歌词我服了,"ChatGPT guessing lyrics by lip reading, I'm impressed"
+2026-12-20,08:00,Zhihu,1,5840000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,08:00,Zhihu,2,2440000,日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？,"A Kansai business delegation of about 80 people will visit Beijing. What signals does this send, and what is worth watching?"
 2026-12-20,08:00,Zhihu,3,1600000,“004型航母”会成为全球史上最大战舰吗？,"Will the ""Type 004 carrier"" become the largest warship in history?"
 2026-12-20,08:00,Zhihu,4,1590000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
@@ -1949,6 +1988,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,08:00,Bilibili,34,213884,博后用AI研究密码学被封号,Postdoc's account banned for using AI to study cryptography
 2026-12-20,08:00,Bilibili,35,210262,从夯到拉锐评复联5角色表现力,Ranking Avengers 5 characters' performances from top to bottom
 2026-12-20,08:00,Bilibili,36,207639,燕云十六声姑苏版本PV,Where Winds Meet Gusu version PV
+2026-12-20,08:00,Bilibili,37,199130,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,08:00,Bilibili,38,192207,广东为什么能降到零下6度,Why can Guangdong drop to minus 6 degrees?
 2026-12-20,08:00,Bilibili,39,188863,生活的锤炼让我变得Q弹爽口,Life's hammering has made me springy and chewy
 2026-12-20,08:00,Bilibili,40,188810,年底内娱闹剧来袭,Year-end entertainment drama arrives
@@ -1996,6 +2036,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,08:00,Kuaishou,32,9708863,女子放生鱼忘水面结冰,Woman releasing fish forgets the water surface is frozen
 2026-12-20,08:00,Kuaishou,33,9684544,女子卫生巾藏K粉被查获,Woman caught hiding ketamine in sanitary pads
 2026-12-20,08:00,Kuaishou,34,9658699,广州马拉松赛鸣枪,Guangzhou Marathon starting gun fires
+2026-12-20,08:00,Kuaishou,35,9634868,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,08:00,Kuaishou,36,9589326,11部剧拿下金鹅挚爱剧集,11 dramas win Golden Goose favorite series
 2026-12-20,08:00,Kuaishou,37,9560669,太子集团资产或收归柬埔寨国有,Prince Group's assets may be nationalized by Cambodia
 2026-12-20,08:00,Kuaishou,38,9537657,日本各界反对66万亿军费,Many in Japan oppose 66 trillion in military spending
@@ -2014,6 +2055,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,09:00,Weibo,2,826425,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
 2026-12-20,09:00,Weibo,3,663738,中国以自身发展为世界提供新机遇,China offers the world new opportunities through its own development
 2026-12-20,09:00,Weibo,4,537183,睡大觉正在成为一种新型成功学,Sleeping a lot is becoming a new kind of success philosophy
+2026-12-20,09:00,Weibo,5,432495,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,09:00,Weibo,6,398335,沙丘3发行商道歉,Dune 3 distributor apologizes
 2026-12-20,09:00,Weibo,7,328254,10多只老虎组团上冰玩把冰踩塌了,More than 10 tigers walk onto the ice together and break it
 2026-12-20,09:00,Weibo,8,317260,男友和异性抖音养火花该分吗,Should you break up if your boyfriend keeps Douyin streaks with the opposite sex?
@@ -2042,6 +2084,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,09:00,Weibo,31,161057,领域铁了心要嗑纯稚,Lingyu is set on shipping Chunzhi
 2026-12-20,09:00,Weibo,32,159024,白敬亭给鹅加了范丞丞欧巴BGM,"Bai Jingting adds a ""Fan Chengcheng oppa"" BGM to the goose"
 2026-12-20,09:00,Weibo,33,157191,PEL选手领域直播念ID被指低俗,PEL player Lingyu accused of vulgarity for reading IDs on livestream
+2026-12-20,09:00,Weibo,34,143061,台舆论称特朗普提中国台湾并非口误,"Taiwan public opinion says Trump's mention of ""China's Taiwan"" was not a slip of the tongue"
 2026-12-20,09:00,Weibo,35,139630,檀健次卢昱晓雪中共舞,Tan Jianci and Lu Yuxiao dance together in the snow
 2026-12-20,09:00,Weibo,36,137077,曼城门将超级巨大离谱失误,"Man City goalkeeper's huge, absurd blunder"
 2026-12-20,09:00,Weibo,37,136590,青稚选择吒宝,Qingzhi picks Zhabao
@@ -2058,6 +2101,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,09:00,Weibo,48,110558,王菲几乎零宣发拿下年度卓越歌手,Faye Wong wins Outstanding Singer of the Year with almost no promotion
 2026-12-20,09:00,Weibo,49,110533,明星海口星光大赏到达,Stars arrive in Haikou for Starlight Awards
 2026-12-20,09:00,Weibo,50,110412,微信马赛克无法被AI还原,WeChat mosaic can't be restored by AI
+2026-12-20,09:00,Zhihu,1,7620000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,09:00,Zhihu,2,2160000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,09:00,Zhihu,3,1770000,怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？,"What to make of OpenAI using AI to optimize DeepSeek and Kimi performance, raising inference speed by up to 116%?"
 2026-12-20,09:00,Zhihu,4,1310000,“004型航母”会成为全球史上最大战舰吗？,"Will the ""Type 004 carrier"" become the largest warship in history?"
@@ -2154,6 +2198,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,09:00,Bilibili,16,361036,如何评价考研英语一难度,How to rate the difficulty of postgraduate exam English I?
 2026-12-20,09:00,Bilibili,17,354550,原神胡桃单曲嗷真最终版,"Genshin Impact Hu Tao single ""Ao Zhen"" final version"
 2026-12-20,09:00,Bilibili,18,333414,HappyWan视频生成能力如何,How good is HappyWan at video generation?
+2026-12-20,09:00,Bilibili,19,312605,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,09:00,Bilibili,20,299222,m0NESY入驻B站,m0NESY joins Bilibili
 2026-12-20,09:00,Bilibili,21,299218,chilichill原神再出神曲,chilichill drops another Genshin banger
 2026-12-20,09:00,Bilibili,22,299213,日本北海道发生7.2级地震,"Magnitude 7.2 earthquake hits Hokkaido, Japan"
@@ -2228,6 +2273,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,09:00,Kuaishou,41,9640311,沈阳保洁大叔深眼窝遗传母亲,Shenyang cleaner uncle got his deep-set eyes from his mother
 2026-12-20,09:00,Kuaishou,42,9609546,沈腾等众星赴海口星光大赏,Shen Teng and other stars head to Haikou for the Starlight Awards
 2026-12-20,09:00,Kuaishou,43,9590511,广州马拉松全马人数创新高,Guangzhou Marathon full-marathon field hits record
+2026-12-20,09:00,Kuaishou,44,9563407,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,09:00,Kuaishou,45,9534159,日本打造准战略轰炸机,Japan builds a quasi-strategic bomber
 2026-12-20,09:00,Kuaishou,46,9515950,刘德华公开朱丽倩结婚油画,Andy Lau reveals wedding oil painting with Carol Chu
 2026-12-20,09:00,Kuaishou,47,9481679,我使馆提醒在美公民进行海外登记,Chinese embassy reminds citizens in the US to register overseas
@@ -2236,6 +2282,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,10:00,Weibo,1,1658328,脑瘫女孩被帅小伙倒追已结婚怀孕,"Girl with cerebral palsy, pursued by a handsome young man, is now married and pregnant"
 2026-12-20,10:00,Weibo,2,910429,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
 2026-12-20,10:00,Weibo,3,714259,中国以自身发展为世界提供新机遇,China offers the world new opportunities through its own development
+2026-12-20,10:00,Weibo,4,500843,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,10:00,Weibo,5,443430,妈妈回应27岁脑瘫女孩结婚怀孕,Mother responds to her 27-year-old daughter with cerebral palsy marrying and getting pregnant
 2026-12-20,10:00,Weibo,6,407727,男友和异性抖音养火花该分吗,Should you break up if your boyfriend keeps Douyin streaks with the opposite sex?
 2026-12-20,10:00,Weibo,7,370675,10多只老虎组团上冰玩把冰踩塌了,More than 10 tigers walk onto the ice together and break it
@@ -2248,6 +2295,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,10:00,Weibo,14,362319,唐艺昕瘦成这样了礼服还勒,Tang Yixin is this thin and her gown is still tight
 2026-12-20,10:00,Weibo,15,361023,白小纯输了粉丝群发言,What Bai Xiaochun's fan group said after the loss
 2026-12-20,10:00,Weibo,16,360768,纯稚,Chun Zhi (fan name for a pairing)
+2026-12-20,10:00,Weibo,17,314818,特朗普直接表态台湾属于中国,Trump directly states that Taiwan belongs to China
 2026-12-20,10:00,Weibo,18,310761,曼城门将超级巨大离谱失误,"Man City goalkeeper's huge, absurd blunder"
 2026-12-20,10:00,Weibo,19,276067,泰国艺人ppkrit的演唱会舞台,Thai artist ppkrit's concert stage
 2026-12-20,10:00,Weibo,20,274060,微信马赛克无法被AI还原,WeChat mosaic can't be restored by AI
@@ -2281,6 +2329,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,10:00,Weibo,48,99417,金鹅荣誉没有尚公主,"Golden Goose honors left out Shang Gongzhu (a title, kept in pinyin)"
 2026-12-20,10:00,Weibo,49,99280,白日提灯,"Bai Ri Ti Deng (a title, kept in pinyin)"
 2026-12-20,10:00,Weibo,50,98613,梁文锋投的项目为何让投资人看不懂,Why investors can't make sense of the project Liang Wenfeng backed
+2026-12-20,10:00,Zhihu,1,9740000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,10:00,Zhihu,2,2890000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,10:00,Zhihu,3,1600000,中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？,"China Mobile Design Institute suspended from all military procurement for bid rigging. What is bid rigging, and what is worth watching?"
 2026-12-20,10:00,Zhihu,4,1410000,单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？,Singles world champion Shi Yuqi narrowly beat badminton robot No. 1 2-1. How advanced are badminton robots now?
@@ -2373,6 +2422,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,10:00,Bilibili,12,459373,复联5漫威的绝望,"Avengers 5, Marvel's despair"
 2026-12-20,10:00,Bilibili,13,455324,原神胡桃单曲嗷真最终版,"Genshin Impact Hu Tao single ""Ao Zhen"" final version"
 2026-12-20,10:00,Bilibili,14,449280,2026年度难绷歌曲TOP10,Top 10 cringe songs of 2026
+2026-12-20,10:00,Bilibili,15,444765,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,10:00,Bilibili,16,437155,2026年的梗都在这了,All of 2026's memes are here
 2026-12-20,10:00,Bilibili,17,433905,电诈团伙为何向马达加斯加转移,Why are telecom fraud gangs moving to Madagascar?
 2026-12-20,10:00,Bilibili,18,431516,韩立被困血罗罩,Han Li trapped in the Blood Luo Shield
@@ -2456,13 +2506,16 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,10:00,Kuaishou,46,9322060,3000公里飞回东北过年,"Flying 3,000 km back to the northeast for New Year"
 2026-12-20,10:00,Kuaishou,47,9276672,埃塞俄比亚选手夺广马冠军,Ethiopian runner wins Guangzhou Marathon
 2026-12-20,10:00,Kuaishou,48,9254529,胡塞武装威胁袭击沙特红海港口,Houthis threaten to attack Saudi Red Sea ports
+2026-12-20,10:00,Kuaishou,49,9225663,特朗普再点台湾民进党颤抖着招架,"Trump calls out Taiwan again, DPP trembles as it tries to cope"
 2026-12-20,11:00,Weibo,1,1546954,脑瘫女孩被帅小伙倒追已结婚怀孕,"Girl with cerebral palsy, pursued by a handsome young man, is now married and pregnant"
 2026-12-20,11:00,Weibo,2,895844,星光大赏出发图,Starlight Awards departure photos
 2026-12-20,11:00,Weibo,3,714188,中国以自身发展为世界提供新机遇,China offers the world new opportunities through its own development
+2026-12-20,11:00,Weibo,4,629110,特朗普直接表态台湾属于中国,Trump directly states that Taiwan belongs to China
 2026-12-20,11:00,Weibo,5,532255,费曼看复联五气得睡不着,Feynman so angry after watching Avengers 5 he couldn't sleep
 2026-12-20,11:00,Weibo,6,509135,男友和异性抖音养火花该分吗,Should you break up if your boyfriend keeps Douyin streaks with the opposite sex?
 2026-12-20,11:00,Weibo,7,414980,妈妈回应27岁脑瘫女孩结婚怀孕,Mother responds to her 27-year-old daughter with cerebral palsy marrying and getting pregnant
 2026-12-20,11:00,Weibo,8,387057,刘思维发文,Liu Siwei posts a statement
+2026-12-20,11:00,Weibo,9,348528,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,11:00,Weibo,10,332534,日本上空出现大量乌鸦宛如末日景象,Huge flocks of crows over Japan look like a doomsday scene
 2026-12-20,11:00,Weibo,11,325824,金价震荡下跌,Gold prices fluctuate and fall
 2026-12-20,11:00,Weibo,12,320270,朝俄韩齐声谴责日本安保三文件,"North Korea, Russia and South Korea jointly condemn Japan's three security documents"
@@ -2504,6 +2557,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,11:00,Weibo,48,130145,曝高迪已起诉摄影师,Gao Di reportedly sues photographer
 2026-12-20,11:00,Weibo,49,123000,张凌赫星光大赏给粉丝送吃的,Zhang Linghe brings snacks to fans at Starlight Awards
 2026-12-20,11:00,Weibo,50,122516,梁文锋投的项目为何让投资人看不懂,Why investors can't make sense of the project Liang Wenfeng backed
+2026-12-20,11:00,Zhihu,1,12380000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,11:00,Zhihu,2,5510000,如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？,"How to assess OpenAI's claim to have solved the Millennium Prize problem ""BSD conjecture"" with a Lean formal proof?"
 2026-12-20,11:00,Zhihu,3,3540000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,11:00,Zhihu,4,2170000,中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？,"China Mobile Design Institute suspended from all military procurement for bid rigging. What is bid rigging, and what is worth watching?"
@@ -2624,6 +2678,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,11:00,Bilibili,40,395098,西甲联赛巴萨3-0皇家社会,La Liga: Barcelona 3-0 Real Sociedad
 2026-12-20,11:00,Bilibili,41,393639,Knight直播看LPL纪录片,Knight watches LPL documentary on stream
 2026-12-20,11:00,Bilibili,42,393312,S赛纪录片风起今朝,"Worlds documentary Feng Qi Jin Zhao (a title, kept in pinyin)"
+2026-12-20,11:00,Bilibili,43,384891,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,11:00,Bilibili,44,377166,在MC里对齐颗粒度,Aligning the granularity in Minecraft
 2026-12-20,11:00,Bilibili,45,376636,如何评价考研英语一难度,How to rate the difficulty of postgraduate exam English I?
 2026-12-20,11:00,Bilibili,46,370984,复联5全剧透激情吐槽,Full-spoiler passionate rant on Avengers 5
@@ -2687,6 +2742,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,12:00,Weibo,5,735979,律师解读AG领域直播念不雅ID,Lawyer explains AG Lingyu reading obscene IDs on livestream
 2026-12-20,12:00,Weibo,6,731287,白小纯 芭莎男士,Bai Xiaochun Harper's Bazaar Men
 2026-12-20,12:00,Weibo,7,552243,刘思维发文,Liu Siwei posts a statement
+2026-12-20,12:00,Weibo,8,374361,特朗普直接表态台湾属于中国,Trump directly states that Taiwan belongs to China
 2026-12-20,12:00,Weibo,9,370139,星光大赏出发图,Starlight Awards departure photos
 2026-12-20,12:00,Weibo,10,356259,男友和异性抖音养火花该分吗,Should you break up if your boyfriend keeps Douyin streaks with the opposite sex?
 2026-12-20,12:00,Weibo,11,356209,宫百万案反转基辅警方刑事立案,"Gong Baiwan case reverses, Kyiv police open criminal case"
@@ -2707,6 +2763,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,12:00,Weibo,26,295167,微信马赛克无法被AI还原,WeChat mosaic can't be restored by AI
 2026-12-20,12:00,Weibo,27,287018,好声音学员伍佳丽离世,Sing! China contestant Wu Jiali dies
 2026-12-20,12:00,Weibo,28,252115,雄鹿大搞阴阳合同被重罚,Bucks heavily fined over side contracts
+2026-12-20,12:00,Weibo,29,252112,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,12:00,Weibo,30,252107,澳门庆回归升旗仪式首次使用中式步操,Macao handover anniversary flag ceremony uses Chinese-style marching for the first time
 2026-12-20,12:00,Weibo,31,252107,巡查组要看材料被告知领导都出门了,"Inspection team asks for materials, told all leaders are out"
 2026-12-20,12:00,Weibo,32,252103,腾讯视频星光大赏,Tencent Video Starlight Awards
@@ -2728,6 +2785,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,12:00,Weibo,48,154750,兰香如故主角逐玉金鹅奖得奖次数前三,"Lan Xiang Ru Gu (a title, kept in pinyin) and Zhu Yu leads among top three for Golden Goose wins"
 2026-12-20,12:00,Weibo,49,153872,安宫牛黄丸双盲试验未见明显获益,Angong Niuhuang pill shows no clear benefit in double-blind trial
 2026-12-20,12:00,Weibo,50,153548,梁文锋投的项目为何让投资人看不懂,Why investors can't make sense of the project Liang Wenfeng backed
+2026-12-20,12:00,Zhihu,1,15040000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,12:00,Zhihu,2,12270000,如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？,"How to assess OpenAI's claim to have solved the Millennium Prize problem ""BSD conjecture"" with a Lean formal proof?"
 2026-12-20,12:00,Zhihu,3,4010000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,12:00,Zhihu,4,2570000,中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？,"China Mobile Design Institute suspended from all military procurement for bid rigging. What is bid rigging, and what is worth watching?"
@@ -2852,6 +2910,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,12:00,Bilibili,44,464149,S赛纪录片风起今朝,"Worlds documentary Feng Qi Jin Zhao (a title, kept in pinyin)"
 2026-12-20,12:00,Bilibili,45,463447,chilichill原神再出神曲,chilichill drops another Genshin banger
 2026-12-20,12:00,Bilibili,46,458639,Knight直播看LPL纪录片,Knight watches LPL documentary on stream
+2026-12-20,12:00,Bilibili,47,428550,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,12:00,Bilibili,48,418244,在MC里对齐颗粒度,Aligning the granularity in Minecraft
 2026-12-20,12:00,Bilibili,49,409634,毁灭大专气哭钢铁侠,"""Doom Junior College"" makes Iron Man cry"
 2026-12-20,12:00,Bilibili,50,407975,荣梓杉案件梳理,Rong Zishan case summary
@@ -2903,6 +2962,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,12:00,Kuaishou,46,9240702,中国球员包揽苏格兰公开赛冠亚军,Chinese players take Scottish Open champion and runner-up
 2026-12-20,12:00,Kuaishou,47,9214981,广州马拉松最后10公里有鸡汤,Chicken soup in the last 10 km of the Guangzhou Marathon
 2026-12-20,12:00,Kuaishou,48,9207293,河南新郎婚礼被灯罩精准套圈,Henan groom precisely ringed by a lampshade at his wedding
+2026-12-20,12:00,Kuaishou,49,9168215,中国自信站上G20舞台,China steps onto the G20 stage with confidence
 2026-12-20,13:00,Weibo,1,2174626,领导要求43秒无删减剪成30秒,Boss demands a 43-second video be cut to 30 seconds without cutting anything
 2026-12-20,13:00,Weibo,2,1501434,考研数学,Postgraduate entrance exam math
 2026-12-20,13:00,Weibo,3,1368919,全国高标准农田超10亿亩,China's high-standard farmland tops 1 billion mu
@@ -2932,12 +2992,14 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,13:00,Weibo,27,310758,27考研数学难,2027 postgraduate exam math is hard
 2026-12-20,13:00,Weibo,28,310659,鞠婧祎血族贵女,Ju Jingyi as a vampire noblewoman
 2026-12-20,13:00,Weibo,29,285589,费曼看复联五气得睡不着,Feynman so angry after watching Avengers 5 he couldn't sleep
+2026-12-20,13:00,Weibo,30,281575,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,13:00,Weibo,31,281306,美瞳怎么突然这么便宜了,Why are colored contacts suddenly so cheap?
 2026-12-20,13:00,Weibo,32,280053,张凌赫星光大赏素颜彩排,Zhang Linghe bare-faced at Starlight Awards rehearsal
 2026-12-20,13:00,Weibo,33,267731,弗拉格48分追平詹姆斯纪录,Cooper Flagg's 48 points ties LeBron James record
 2026-12-20,13:00,Weibo,34,258233,唐艺昕瘦成这样了礼服还勒,Tang Yixin is this thin and her gown is still tight
 2026-12-20,13:00,Weibo,35,241704,考研数一,Postgraduate exam Math I
 2026-12-20,13:00,Weibo,36,227596,家庭教师,"Jia Ting Jiao Shi (a title, kept in pinyin)"
+2026-12-20,13:00,Weibo,37,214556,特朗普直接表态台湾属于中国,Trump directly states that Taiwan belongs to China
 2026-12-20,13:00,Weibo,38,212799,钟丽缇冻得全程捂着肚子,Christy Chung so cold she held her stomach the whole time
 2026-12-20,13:00,Weibo,39,208978,金价震荡下跌,Gold prices fluctuate and fall
 2026-12-20,13:00,Weibo,40,206974,撕哈搭子申请出战,"""Sihada buddy"" asks to join the fight"
@@ -2952,6 +3014,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,13:00,Weibo,49,170924,女子捡8900元内疚十余年,"Woman who picked up 8,900 yuan felt guilty for over ten years"
 2026-12-20,13:00,Weibo,50,169429,共享单车五个创始人现状令人唏嘘,The current fate of five bike-sharing founders is sobering
 2026-12-20,13:00,Zhihu,1,19550000,如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？,"How to assess OpenAI's claim to have solved the Millennium Prize problem ""BSD conjecture"" with a Lean formal proof?"
+2026-12-20,13:00,Zhihu,2,11530000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,13:00,Zhihu,3,4300000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,13:00,Zhihu,4,2930000,中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？,"China Mobile Design Institute suspended from all military procurement for bid rigging. What is bid rigging, and what is worth watching?"
 2026-12-20,13:00,Zhihu,5,2430000,如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？,"What to make of the Gansu Provincial Museum's ""Galloping Horse Treading on a Flying Swallow"" being lent to the National Museum for half a year?"
@@ -3074,6 +3137,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,13:00,Bilibili,43,527733,chilichill原神再出神曲,chilichill drops another Genshin banger
 2026-12-20,13:00,Bilibili,44,516549,当复联成员参加宿舍校运会,When the Avengers join a dorm sports meet
 2026-12-20,13:00,Bilibili,45,514458,曼城2-1战胜赫尔城,Man City beat Hull City 2-1
+2026-12-20,13:00,Bilibili,46,472634,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,13:00,Bilibili,47,442216,2026年度内娱演技大赏,2026 Chinese entertainment acting awards
 2026-12-20,13:00,Bilibili,48,432089,Knight直播看LPL纪录片,Knight watches LPL documentary on stream
 2026-12-20,13:00,Bilibili,49,425596,在MC里对齐颗粒度,Aligning the granularity in Minecraft
@@ -3169,6 +3233,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,14:00,Weibo,40,199766,法硕,Law master's exam
 2026-12-20,14:00,Weibo,41,197961,刘思维发文,Liu Siwei posts a statement
 2026-12-20,14:00,Weibo,42,195132,成都大批市民在一拱桥下挖铜钱,Large crowds in Chengdu dig for copper coins under an arch bridge
+2026-12-20,14:00,Weibo,43,191932,特朗普称中国台湾让台当局气急败坏,"Trump saying ""China's Taiwan"" leaves Taiwan authorities flustered and exasperated"
 2026-12-20,14:00,Weibo,44,190906,王楚钦真正的世界不在俯瞰里,Wang Chuqin: the real world is not in looking down from above
 2026-12-20,14:00,Weibo,45,181587,刘宇宁张凌赫丁程鑫周柯宇星光大赏舞台,"Liu Yuning, Zhang Linghe, Ding Chengxin and Zhou Keyu Starlight Awards stage"
 2026-12-20,14:00,Weibo,46,180372,李现东帝汶拍到蓝鲸,Li Xian films a blue whale in East Timor
@@ -3176,6 +3241,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,14:00,Weibo,48,169623,女子捡8900元内疚十余年,"Woman who picked up 8,900 yuan felt guilty for over ten years"
 2026-12-20,14:00,Weibo,49,165651,家庭教师,"Jia Ting Jiao Shi (a title, kept in pinyin)"
 2026-12-20,14:00,Weibo,50,164305,机器人都已经发展成这样了吗,Have robots really developed this far?
+2026-12-20,14:00,Zhihu,1,10410000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,14:00,Zhihu,2,4530000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,14:00,Zhihu,3,3180000,中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？,"China Mobile Design Institute suspended from all military procurement for bid rigging. What is bid rigging, and what is worth watching?"
 2026-12-20,14:00,Zhihu,4,2240000,如何看待网传DeepSeek推出申请制闭源网络安全模型deepseek-flash-security？,"What to make of reports that DeepSeek launched an application-only closed-source security model, deepseek-flash-security?"
@@ -3297,6 +3363,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,14:00,Bilibili,41,472995,2026年度内娱演技大赏,2026 Chinese entertainment acting awards
 2026-12-20,14:00,Bilibili,42,467511,当复联成员参加宿舍校运会,When the Avengers join a dorm sports meet
 2026-12-20,14:00,Bilibili,43,457833,西甲联赛巴萨3-0皇家社会,La Liga: Barcelona 3-0 Real Sociedad
+2026-12-20,14:00,Bilibili,44,454137,特朗普称芯片是在中国台湾生产的,"Trump says chips are produced in ""China's Taiwan"""
 2026-12-20,14:00,Bilibili,45,426294,复联5片尾彩蛋有何用意,What is the point of Avengers 5's post-credits scene?
 2026-12-20,14:00,Bilibili,46,424692,显卡出货量为何暴跌56%,Why did GPU shipments plunge 56%?
 2026-12-20,14:00,Bilibili,47,401615,凡人边界之战藏了什么细节,What details are hidden in Fanren's border war?
@@ -3407,6 +3474,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,15:00,Zhihu,3,7040000,如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？,"What to make of the Gansu Provincial Museum's ""Galloping Horse Treading on a Flying Swallow"" being lent to the National Museum for half a year?"
 2026-12-20,15:00,Zhihu,4,2630000,如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？,How to rate Robert Downey Jr.'s Doctor Doom in Avengers 5?
 2026-12-20,15:00,Zhihu,5,2600000,自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？,A self-media outlet says Pang Dong Lai's old Xinxiang site still has no tenant at a 4 million rent. Can it still be revived?
+2026-12-20,15:00,Zhihu,6,2580000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,15:00,Zhihu,7,2570000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,15:00,Zhihu,8,2560000,为什么学校只教going to，而口语中从来都是gonna？,"Why do schools only teach ""going to"" when people always say ""gonna""?"
 2026-12-20,15:00,Zhihu,9,2560000,如何看待网传DeepSeek推出申请制闭源网络安全模型deepseek-flash-security？,"What to make of reports that DeepSeek launched an application-only closed-source security model, deepseek-flash-security?"
@@ -3634,6 +3702,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,16:00,Zhihu,3,7970000,如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？,"What to make of the Gansu Provincial Museum's ""Galloping Horse Treading on a Flying Swallow"" being lent to the National Museum for half a year?"
 2026-12-20,16:00,Zhihu,4,3010000,如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？,How to rate Robert Downey Jr.'s Doctor Doom in Avengers 5?
 2026-12-20,16:00,Zhihu,5,2900000,自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？,A self-media outlet says Pang Dong Lai's old Xinxiang site still has no tenant at a 4 million rent. Can it still be revived?
+2026-12-20,16:00,Zhihu,6,2850000,如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？,"What do you make of Trump saying ""Chips are produced in China, to be precise China's Taiwan, and it is quite absurd for us to be discussing not selling chips to the place that produces them""?"
 2026-12-20,16:00,Zhihu,7,2820000,郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？,"A Zhengzhou barbecue shop hit by nearly 1,000 malicious reviews from a competitor; 3-yuan reviews dragged down a 600,000-yuan shop. What problems does this expose, and how can merchants protect their rights?"
 2026-12-20,16:00,Zhihu,8,2810000,为什么学校只教going to，而口语中从来都是gonna？,"Why do schools only teach ""going to"" when people always say ""gonna""?"
 2026-12-20,16:00,Zhihu,9,2800000,如何看待网传DeepSeek推出申请制闭源网络安全模型deepseek-flash-security？,"What to make of reports that DeepSeek launched an application-only closed-source security model, deepseek-flash-security?"
@@ -3834,6 +3903,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,17:00,Weibo,26,330517,suk,suk
 2026-12-20,17:00,Weibo,27,329070,孙俪即将成为全家最矮的人,Sun Li is about to become the shortest in her family
 2026-12-20,17:00,Weibo,28,325746,研究人员建议ICU停用奥司他韦,Researchers suggest ICUs stop using oseltamivir
+2026-12-20,17:00,Weibo,29,325108,胡冰涉嫌严重违纪违法被查,Hu Bing under investigation on suspicion of serious violations of discipline and law
 2026-12-20,17:00,Weibo,30,325079,中国不打第一枪也绝不让日本打第二枪,"China won't fire the first shot, and won't let Japan fire the second"
 2026-12-20,17:00,Weibo,31,325075,年轻人的冰箱是没有塑料袋的,Young people's fridges have no plastic bags
 2026-12-20,17:00,Weibo,32,310390,谭松韵刘学义红毯离婚感,Tan Songyun and Liu Xueyi's red carpet feels like a divorce
@@ -3951,7 +4021,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,17:00,Bilibili,15,848125,雨爱但是冻雨,"Love rain, but freezing rain"
 2026-12-20,17:00,Bilibili,16,842745,原神胡桃单曲嗷真最终版,"Genshin Impact Hu Tao single ""Ao Zhen"" final version"
 2026-12-20,17:00,Bilibili,17,840100,东北超级碗现场,At the Northeast Super Bowl
-2026-12-20,17:00,Bilibili,18,835536,弗拉格48分后假装上场,Flagg pretends to check in after scoring 48
+2026-12-20,17:00,Bilibili,18,835536,弗拉格48分后假装上场,Cooper Flagg pretends to check in after scoring 48
 2026-12-20,17:00,Bilibili,19,828139,被OpenAI攻克的BSD猜想是什么,What is the BSD conjecture OpenAI solved?
 2026-12-20,17:00,Bilibili,20,808998,拉宏桑走到欧洲了,Lahong-san has walked to Europe
 2026-12-20,17:00,Bilibili,21,803529,UP主自制复联5前传,Creator makes own Avengers 5 prequel
@@ -3990,6 +4060,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,17:00,Kuaishou,4,13045084,病猪事件60人被采取刑事强制措施,Sick pig case: 60 people placed under criminal compulsory measures
 2026-12-20,17:00,Kuaishou,5,13042934,毛孩子也来拍北方的狼族,"Pets also film ""Wolf Clan of the North"""
 2026-12-20,17:00,Kuaishou,6,12181233,雪地里给萌娃拍转场,Filming transition shots of a cute kid in the snow
+2026-12-20,17:00,Kuaishou,7,10934145,国家文物局原副局长胡冰被查,"Hu Bing, former deputy director of the National Cultural Heritage Administration, under investigation"
 2026-12-20,17:00,Kuaishou,8,10845703,田曦薇 花仙子掉落人间,"Tian Xiwei, a flower fairy fallen to earth"
 2026-12-20,17:00,Kuaishou,9,10506227,我国能源家底更加殷实,China's energy reserves are more abundant
 2026-12-20,17:00,Kuaishou,10,10123974,刘德华14岁女儿正面照曝光,Front-facing photo of Andy Lau's 14-year-old daughter revealed
@@ -4061,6 +4132,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,18:00,Weibo,27,240528,36岁文科状元称空气有毒食物有害,36-year-old former humanities top scorer says air is toxic and food is harmful
 2026-12-20,18:00,Weibo,28,240452,澳大利亚ICU几乎停用奥司他韦治疗流感,Australian ICUs have almost stopped using oseltamivir for flu
 2026-12-20,18:00,Weibo,29,239968,韩路公司每天睁眼支出39万,"Han Lu's company spends 390,000 yuan a day the moment he wakes up"
+2026-12-20,18:00,Weibo,30,239696,胡冰涉嫌严重违纪违法被查,Hu Bing under investigation on suspicion of serious violations of discipline and law
 2026-12-20,18:00,Weibo,31,239509,Ming加入WBG,Ming joins WBG
 2026-12-20,18:00,Weibo,32,239154,AG俱乐部也该为选手直播内容把关,AG club should also vet its players' livestream content
 2026-12-20,18:00,Weibo,33,238821,律师谈直播念ID筛选义务,Lawyer on duty to screen IDs read on livestream
@@ -4205,7 +4277,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,18:00,Bilibili,43,493614,chilichill原神再出神曲,chilichill drops another Genshin banger
 2026-12-20,18:00,Bilibili,44,470495,复联5片尾彩蛋有何用意,What is the point of Avengers 5's post-credits scene?
 2026-12-20,18:00,Bilibili,45,463991,如何评价考研英语一难度,How to rate the difficulty of postgraduate exam English I?
-2026-12-20,18:00,Bilibili,46,460475,弗拉格48分后假装上场,Flagg pretends to check in after scoring 48
+2026-12-20,18:00,Bilibili,46,460475,弗拉格48分后假装上场,Cooper Flagg pretends to check in after scoring 48
 2026-12-20,18:00,Bilibili,47,458251,鸣潮共鸣者安娜PV,Wuthering Waves Resonator Anna PV
 2026-12-20,18:00,Bilibili,48,457973,S赛纪录片风起今朝,"Worlds documentary Feng Qi Jin Zhao (a title, kept in pinyin)"
 2026-12-20,18:00,Bilibili,49,455140,英伟达GPU出租模式细节曝光,Details of Nvidia's GPU rental model revealed
@@ -4214,6 +4286,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,18:00,Kuaishou,2,12252726,病猪事件60人被采取刑事强制措施,Sick pig case: 60 people placed under criminal compulsory measures
 2026-12-20,18:00,Kuaishou,3,11487658,冰雪旅游专列持续上新,Ice and snow tourism trains keep launching
 2026-12-20,18:00,Kuaishou,4,11361319,眼睛一闭一睁快手直播十年过去了,Blink and Kuaishou livestreaming has been around for ten years
+2026-12-20,18:00,Kuaishou,5,11320567,国家文物局原副局长胡冰被查,"Hu Bing, former deputy director of the National Cultural Heritage Administration, under investigation"
 2026-12-20,18:00,Kuaishou,6,11109609,我国能源家底更加殷实,China's energy reserves are more abundant
 2026-12-20,18:00,Kuaishou,7,10891432,手套灌满温水模拟牵手,Glove filled with warm water to simulate holding hands
 2026-12-20,18:00,Kuaishou,8,10446342,DORN和THIO的双人版biteme,DORN and THIO's duet version of biteme
@@ -4287,6 +4360,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,19:00,Weibo,27,330326,檀健次的手机,Tan Jianci's phone
 2026-12-20,19:00,Weibo,28,330047,提级调查宰销濒死病猪问题,Higher-level investigation into slaughter and sale of dying sick pigs
 2026-12-20,19:00,Weibo,29,328599,日本人做的中日对比图中国多笑脸,Japanese-made China-Japan comparison image shows more smiling faces in China
+2026-12-20,19:00,Weibo,30,327867,胡冰涉嫌严重违纪违法被查,Hu Bing under investigation on suspicion of serious violations of discipline and law
 2026-12-20,19:00,Weibo,31,327138,丁程鑫抬手马嘉祺宋亚轩贺峻霖秒跟,"Ding Chengxin raises his hand, Ma Jiaqi, Song Yaxuan and He Junlin follow instantly"
 2026-12-20,19:00,Weibo,32,326283,打开了一本名为刻薄的书,"Opened a book called ""Harsh"""
 2026-12-20,19:00,Weibo,33,325297,为什么肺癌容易跑到脑子里,Why does lung cancer tend to spread to the brain?
@@ -4420,7 +4494,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,19:00,Bilibili,32,570912,毁灭大专气哭钢铁侠,"""Doom Junior College"" makes Iron Man cry"
 2026-12-20,19:00,Bilibili,33,566238,本轮降雪为何集中在南方,Why is this snowfall concentrated in the south?
 2026-12-20,19:00,Bilibili,34,558568,英伟达GPU出租模式细节曝光,Details of Nvidia's GPU rental model revealed
-2026-12-20,19:00,Bilibili,35,557755,弗拉格48分后假装上场,Flagg pretends to check in after scoring 48
+2026-12-20,19:00,Bilibili,35,557755,弗拉格48分后假装上场,Cooper Flagg pretends to check in after scoring 48
 2026-12-20,19:00,Bilibili,36,541572,洛克S6赛季炫彩实机,Roco Kingdom S6 shiny gameplay
 2026-12-20,19:00,Bilibili,37,539134,在B站就能玩到的搜打撤,Extraction shooters you can play right on Bilibili
 2026-12-20,19:00,Bilibili,38,531600,霍格沃兹东北校区开学典礼,Opening ceremony of Hogwarts Northeast campus
@@ -4441,6 +4515,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,19:00,Kuaishou,3,12663733,冰雪旅游专列持续上新,Ice and snow tourism trains keep launching
 2026-12-20,19:00,Kuaishou,4,12612877,毛孩子也来拍北方的狼族,"Pets also film ""Wolf Clan of the North"""
 2026-12-20,19:00,Kuaishou,5,12092273,手套灌满温水模拟牵手,Glove filled with warm water to simulate holding hands
+2026-12-20,19:00,Kuaishou,6,11658360,国家文物局原副局长胡冰被查,"Hu Bing, former deputy director of the National Cultural Heritage Administration, under investigation"
 2026-12-20,19:00,Kuaishou,7,11248776,我国能源家底更加殷实,China's energy reserves are more abundant
 2026-12-20,19:00,Kuaishou,8,10598323,赤峰北边下雪南边雪小,"Snow in northern Chifeng, light snow in the south"
 2026-12-20,19:00,Kuaishou,9,10547204,哈尔滨冰雪大世界冰剑成真,Harbin Ice and Snow World's ice sword comes to life
@@ -4512,6 +4587,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,20:00,Weibo,26,395732,官媒批别把路边车位当印钞机,Official media: don't treat roadside parking as a money printer
 2026-12-20,20:00,Weibo,27,384068,复联5最大反转被提前官宣毁了,Avengers 5's biggest twist spoiled by early announcement
 2026-12-20,20:00,Weibo,28,375344,你拥有发朋友圈自由吗,Do you have freedom to post on WeChat Moments?
+2026-12-20,20:00,Weibo,29,371642,胡冰涉嫌严重违纪违法被查,Hu Bing under investigation on suspicion of serious violations of discipline and law
 2026-12-20,20:00,Weibo,30,359359,韩路公司每天睁眼支出39万,"Han Lu's company spends 390,000 yuan a day the moment he wakes up"
 2026-12-20,20:00,Weibo,31,352735,田曦薇 执金钗,"Tian Xiwei Zhi Jin Chai (a title, kept in pinyin)"
 2026-12-20,20:00,Weibo,32,352598,AG俱乐部也该为选手直播内容把关,AG club should also vet its players' livestream content
@@ -4593,7 +4669,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,20:00,Douyin,28,8467383,AQ击败UR晋级启点赛,AQ beats UR to advance to the Qidian tournament
 2026-12-20,20:00,Douyin,29,8253291,弗拉格48分率独行侠大胜公牛,Cooper Flagg scores 48 as Mavericks rout Bulls
 2026-12-20,20:00,Douyin,30,8240106,寻找酒店跨年高手,Looking for hotel New Year's Eve experts
-2026-12-20,20:00,Douyin,31,8201652,星光大赏内场,Inside the Starlight Awards
+2026-12-20,20:00,Douyin,31,8201652,星光大赏内场,Inside the Starlight Awards venue
 2026-12-20,20:00,Douyin,32,8124111,新聊斋就这样纯恨变纯爱,New Liao Zhai turns pure hate into pure love just like that
 2026-12-20,20:00,Douyin,33,7985842,张凌赫田曦薇走红毯好养眼,"Zhang Linghe and Tian Xiwei on the red carpet, easy on the eyes"
 2026-12-20,20:00,Douyin,34,7979924,张杰生日快乐,Happy birthday Jason Zhang
@@ -4660,7 +4736,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,20:00,Bilibili,46,406749,这便是他在复联5中封神的原因,This is why he became a legend in Avengers 5
 2026-12-20,20:00,Bilibili,47,392485,电诈团伙为何向马达加斯加转移,Why are telecom fraud gangs moving to Madagascar?
 2026-12-20,20:00,Bilibili,48,368619,我们跟毁灭博士拼了吧,Let's go all in against Doctor Doom
-2026-12-20,20:00,Bilibili,49,365547,弗拉格48分后假装上场,Flagg pretends to check in after scoring 48
+2026-12-20,20:00,Bilibili,49,365547,弗拉格48分后假装上场,Cooper Flagg pretends to check in after scoring 48
 2026-12-20,20:00,Bilibili,50,363777,2026年度内娱演技大赏,2026 Chinese entertainment acting awards
 2026-12-20,20:00,Kuaishou,1,12914254,澳门回归27周年,27th anniversary of Macao's return
 2026-12-20,20:00,Kuaishou,2,12912759,病猪事件60人被采取刑事强制措施,Sick pig case: 60 people placed under criminal compulsory measures
@@ -4668,6 +4744,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,20:00,Kuaishou,4,12537877,毛孩子也来拍北方的狼族,"Pets also film ""Wolf Clan of the North"""
 2026-12-20,20:00,Kuaishou,5,11504604,手套灌满温水模拟牵手,Glove filled with warm water to simulate holding hands
 2026-12-20,20:00,Kuaishou,6,11289431,男子撞人致死拖欠赔偿款被抓,Man who killed someone in a crash arrested for unpaid compensation
+2026-12-20,20:00,Kuaishou,7,11066302,国家文物局原副局长胡冰被查,"Hu Bing, former deputy director of the National Cultural Heritage Administration, under investigation"
 2026-12-20,20:00,Kuaishou,8,10994675,鞠婧祎 你究竟要美出怎样的人生,"Ju Jingyi, just how beautiful a life will you live?"
 2026-12-20,20:00,Kuaishou,9,10487635,虎与凤为何相聚在一面鼓上,Why do a tiger and a phoenix meet on one drum?
 2026-12-20,20:00,Kuaishou,10,10222523,重庆客车翻下堡坎1死1伤,"Chongqing bus goes over embankment, 1 dead and 1 injured"
@@ -4680,6 +4757,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,20:00,Kuaishou,17,10138411,鞠婧祎出发图界最严厉的母亲,"Ju Jingyi, the strictest mother in the world of departure photos"
 2026-12-20,20:00,Kuaishou,18,10120018,哈尔滨冰雪大世界冰剑成真,Harbin Ice and Snow World's ice sword comes to life
 2026-12-20,20:00,Kuaishou,19,10092923,吃鸡特种兵空降阿勒泰将军山,PUBG special forces airdrop onto Jiangjun Mountain in Altay
+2026-12-20,20:00,Kuaishou,20,10071810,张国清会见伊朗副总统阿夫辛,Zhang Guoqing meets Iranian Vice President Afshin
 2026-12-20,20:00,Kuaishou,21,10045975,星光大赏,Starlight Awards
 2026-12-20,20:00,Kuaishou,22,10028298,全国乒乓球锦标赛向鹏胜林高远,National Table Tennis Championships: Xiang Peng beats Lin Gaoyuan
 2026-12-20,20:00,Kuaishou,23,10003301,歌手伍佳丽病逝年仅40岁,Singer Wu Jiali dies of illness at just 40
@@ -4737,6 +4815,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,21:00,Weibo,26,413492,病猪事件60人被采取刑事强制措施,Sick pig case: 60 people placed under criminal compulsory measures
 2026-12-20,21:00,Weibo,27,413205,试管婴儿不应被视作缺陷,IVF babies should not be seen as defective
 2026-12-20,21:00,Weibo,28,412995,你拥有发朋友圈自由吗,Do you have freedom to post on WeChat Moments?
+2026-12-20,21:00,Weibo,29,412808,胡冰涉嫌严重违纪违法被查,Hu Bing under investigation on suspicion of serious violations of discipline and law
 2026-12-20,21:00,Weibo,30,412665,李楠称几万美元Token写出鸿蒙,Li Nan says a few tens of thousands of dollars in tokens could write HarmonyOS
 2026-12-20,21:00,Weibo,31,412328,厉娜好友说许飞执念特别深,Li Na's friend says Xu Fei had a very deep obsession
 2026-12-20,21:00,Weibo,32,412156,领域越骂越疯,Lingyu gets wilder the more he's criticized
@@ -4818,7 +4897,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,21:00,Douyin,28,8355520,古有望梅止渴今有望煤取暖,"In ancient times, gazing at plums to quench thirst; today, gazing at coal to keep warm"
 2026-12-20,21:00,Douyin,29,8336304,火影妖怪自来也PV及初爆料,Naruto yokai Jiraiya PV and first reveal
 2026-12-20,21:00,Douyin,30,8312611,寻找酒店跨年高手,Looking for hotel New Year's Eve experts
-2026-12-20,21:00,Douyin,31,8036053,星光大赏内场,Inside the Starlight Awards
+2026-12-20,21:00,Douyin,31,8036053,星光大赏内场,Inside the Starlight Awards venue
 2026-12-20,21:00,Douyin,32,8011552,新聊斋就这样纯恨变纯爱,New Liao Zhai turns pure hate into pure love just like that
 2026-12-20,21:00,Douyin,33,7889053,星光大赏男明星红毯妆造,Starlight Awards actors' red carpet makeup and styling
 2026-12-20,21:00,Douyin,34,7837062,张凌赫田曦薇走红毯好养眼,"Zhang Linghe and Tian Xiwei on the red carpet, easy on the eyes"
@@ -4895,6 +4974,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,21:00,Kuaishou,6,12241167,毛孩子也来拍北方的狼族,"Pets also film ""Wolf Clan of the North"""
 2026-12-20,21:00,Kuaishou,7,12174939,2026我的年度关键词,My 2026 keyword of the year
 2026-12-20,21:00,Kuaishou,8,12025569,男子撞人致死拖欠赔偿款被抓,Man who killed someone in a crash arrested for unpaid compensation
+2026-12-20,21:00,Kuaishou,9,11598891,国家文物局原副局长胡冰被查,"Hu Bing, former deputy director of the National Cultural Heritage Administration, under investigation"
 2026-12-20,21:00,Kuaishou,10,11380177,央视曝光不法商家倒卖农机骗补,CCTV exposes illegal dealers reselling farm machinery to defraud subsidies
 2026-12-20,21:00,Kuaishou,11,11113136,涉喀什马鞍山两条文旅信息均不实,Two tourism posts about Kashgar and Ma'anshan are both false
 2026-12-20,21:00,Kuaishou,12,11081104,刘德华14岁女儿正面照曝光,Front-facing photo of Andy Lau's 14-year-old daughter revealed
@@ -4911,6 +4991,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,21:00,Kuaishou,23,10539200,全国乒乓球锦标赛向鹏胜林高远,National Table Tennis Championships: Xiang Peng beats Lin Gaoyuan
 2026-12-20,21:00,Kuaishou,24,10509602,孟子义 完全歌剧魅影来的,Meng Ziyi straight out of The Phantom of the Opera
 2026-12-20,21:00,Kuaishou,25,10487413,众人轮番堆叠叠乐塔,People take turns stacking a Jenga tower
+2026-12-20,21:00,Kuaishou,26,10465191,张国清会见伊朗副总统阿夫辛,Zhang Guoqing meets Iranian Vice President Afshin
 2026-12-20,21:00,Kuaishou,27,10461419,马闻远在线陪看新聊斋,Ma Wenyuan watches New Liao Zhai live with fans
 2026-12-20,21:00,Kuaishou,28,10410442,全锦赛男团决赛周启豪0比3于继宁,National Championships men's team final: Zhou Qihao 0-3 Yu Jining
 2026-12-20,21:00,Kuaishou,29,10370132,沈腾又在哪惹祸呢,Where's Shen Teng causing trouble now?
@@ -4950,6 +5031,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,22:00,Weibo,14,486490,白小纯客串告别信,Bai Xiaochun's farewell letter as guest
 2026-12-20,22:00,Weibo,15,430704,宫百万,Gong Baiwan
 2026-12-20,22:00,Weibo,16,429992,沈腾听到周深得奖的反应,Shen Teng's reaction to Zhou Shen winning an award
+2026-12-20,22:00,Weibo,17,424687,黑龙江省纪委监委已对5人采取留置措施,Heilongjiang provincial discipline inspection and supervision commission has placed 5 people in detention (liuzhi)
 2026-12-20,22:00,Weibo,18,421734,李楠改口鸿蒙重写需221万美元,Li Nan changes his figure: rewriting HarmonyOS would take $2.21 million
 2026-12-20,22:00,Weibo,19,414012,14岁孩子瞒父母2.87克金饰卖了774元,14-year-old secretly sells 2.87 grams of gold jewelry for 774 yuan
 2026-12-20,22:00,Weibo,20,409107,宫百万住所内其他野生动物未被带走,Other wild animals at Gong Baiwan's residence were not taken away
@@ -5042,7 +5124,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,22:00,Douyin,28,8388709,鞠婧祎星光大赏美神归来,"Ju Jingyi, goddess of beauty, returns at the Starlight Awards"
 2026-12-20,22:00,Douyin,29,8261896,古有望梅止渴今有望煤取暖,"In ancient times, gazing at plums to quench thirst; today, gazing at coal to keep warm"
 2026-12-20,22:00,Douyin,30,8082023,寻找酒店跨年高手,Looking for hotel New Year's Eve experts
-2026-12-20,22:00,Douyin,31,7897124,星光大赏内场,Inside the Starlight Awards
+2026-12-20,22:00,Douyin,31,7897124,星光大赏内场,Inside the Starlight Awards venue
 2026-12-20,22:00,Douyin,32,7846178,新聊斋就这样纯恨变纯爱,New Liao Zhai turns pure hate into pure love just like that
 2026-12-20,22:00,Douyin,33,7840941,张凌赫田曦薇走红毯好养眼,"Zhang Linghe and Tian Xiwei on the red carpet, easy on the eyes"
 2026-12-20,22:00,Douyin,34,7796024,特鲁索娃产后复出夺全俄冠军,Trusova returns after childbirth and wins the Russian title
@@ -5122,6 +5204,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,22:00,Kuaishou,9,11726791,林允摔了,Lin Yun fell
 2026-12-20,22:00,Kuaishou,10,11458288,C罗身体年龄28.9岁,Cristiano Ronaldo's body age is 28.9
 2026-12-20,22:00,Kuaishou,11,11364630,涉喀什马鞍山两条文旅信息均不实,Two tourism posts about Kashgar and Ma'anshan are both false
+2026-12-20,22:00,Kuaishou,12,11231041,国家文物局原副局长胡冰被查,"Hu Bing, former deputy director of the National Cultural Heritage Administration, under investigation"
 2026-12-20,22:00,Kuaishou,13,11046533,刘德华14岁女儿正面照曝光,Front-facing photo of Andy Lau's 14-year-old daughter revealed
 2026-12-20,22:00,Kuaishou,14,10824601,央视曝光不法商家倒卖农机骗补,CCTV exposes illegal dealers reselling farm machinery to defraud subsidies
 2026-12-20,22:00,Kuaishou,15,10804292,探访甘肃会宁震后的张家咀村,"Visiting Zhangjiazui village in Huining, Gansu after the earthquake"
@@ -5142,6 +5225,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,22:00,Kuaishou,30,10448223,日本乌鸦密布网友直呼末日,"Crows blanket Japan, netizens call it doomsday"
 2026-12-20,22:00,Kuaishou,31,10430902,孟子义 完全歌剧魅影来的,Meng Ziyi straight out of The Phantom of the Opera
 2026-12-20,22:00,Kuaishou,32,10407132,歌手伍佳丽病逝年仅40岁,Singer Wu Jiali dies of illness at just 40
+2026-12-20,22:00,Kuaishou,33,10371988,张国清会见伊朗副总统阿夫辛,Zhang Guoqing meets Iranian Vice President Afshin
 2026-12-20,22:00,Kuaishou,34,10347053,河南男子给96岁父亲搭暖棚,Henan man builds a heated shelter for his 96-year-old father
 2026-12-20,22:00,Kuaishou,35,10322814,张凌赫走秀把台下沈腾看兴奋了,Zhang Linghe's runway walk excites Shen Teng in the audience
 2026-12-20,22:00,Kuaishou,36,10303661,AG领域被禁赛,AG Lingyu banned from competing
@@ -5186,6 +5270,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,23:00,Weibo,26,1524005,伤腰特别狠的姿势 很多人每天都在做,"A posture that hurts the lower back badly, done by many every day"
 2026-12-20,23:00,Weibo,27,1521839,宫百万,Gong Baiwan
 2026-12-20,23:00,Weibo,28,1519998,李楠改口鸿蒙重写需221万美元,Li Nan changes his figure: rewriting HarmonyOS would take $2.21 million
+2026-12-20,23:00,Weibo,29,1517329,黑龙江省纪委监委已对5人采取留置措施,Heilongjiang provincial discipline inspection and supervision commission has placed 5 people in detention (liuzhi)
 2026-12-20,23:00,Weibo,30,1515675,宗馥莉单飞推新品牌目标300亿,"Zong Fuli goes solo with new brand, targets 30 billion"
 2026-12-20,23:00,Weibo,31,1513284,AG和平精英项目经理及领队被扣绩效,AG Peacekeeper Elite project manager and team leader docked performance pay
 2026-12-20,23:00,Weibo,32,1510383,青稚最后抱着八月向大家说拜拜,Qingzhi hugs Bayue at the end and says goodbye to everyone
@@ -5267,7 +5352,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,23:00,Douyin,28,8225465,古有望梅止渴今有望煤取暖,"In ancient times, gazing at plums to quench thirst; today, gazing at coal to keep warm"
 2026-12-20,23:00,Douyin,29,8110044,周佑凌徐绿杨星光大赏超甜售后,Zhou Youling and Xu Lüyang's super sweet aftermath at the Starlight Awards
 2026-12-20,23:00,Douyin,30,7841440,寻找酒店跨年高手,Looking for hotel New Year's Eve experts
-2026-12-20,23:00,Douyin,31,7834022,星光大赏内场,Inside the Starlight Awards
+2026-12-20,23:00,Douyin,31,7834022,星光大赏内场,Inside the Starlight Awards venue
 2026-12-20,23:00,Douyin,32,7813953,新聊斋就这样纯恨变纯爱,New Liao Zhai turns pure hate into pure love just like that
 2026-12-20,23:00,Douyin,33,7798056,张凌赫田曦薇走红毯好养眼,"Zhang Linghe and Tian Xiwei on the red carpet, easy on the eyes"
 2026-12-20,23:00,Douyin,34,7795894,虞书欣低饱和色系裙子完全公主,Esther Yu is a total princess in a muted dress
@@ -5352,6 +5437,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,23:00,Kuaishou,14,10353653,川渝人为什么一到冬天就忙着熏肉,Why Sichuan and Chongqing people get busy smoking meat every winter
 2026-12-20,23:00,Kuaishou,15,10323983,吴宜泽vs周跃龙,Wu Yize vs Zhou Yuelong
 2026-12-20,23:00,Kuaishou,16,10323180,2026严肃进入神图单发时代,2026 seriously enters the era of iconic single-photo posts
+2026-12-20,23:00,Kuaishou,17,10299886,国家文物局原副局长胡冰被查,"Hu Bing, former deputy director of the National Cultural Heritage Administration, under investigation"
 2026-12-20,23:00,Kuaishou,18,10275916,五月天电影定档12月31日,Mayday film set for December 31
 2026-12-20,23:00,Kuaishou,19,10255162,冬至就爱这一口糯叽叽,"On the winter solstice, craving something soft and chewy"
 2026-12-20,23:00,Kuaishou,20,10230135,榆林家族杀人案数被告人提起申诉,Several defendants in Yulin family murder case file appeals
@@ -5380,6 +5466,7 @@ date,hour_china,platform,rank,heat,title_zh,title_en
 2026-12-20,23:00,Kuaishou,43,9655004,探访甘肃会宁震后的张家咀村,"Visiting Zhangjiazui village in Huining, Gansu after the earthquake"
 2026-12-20,23:00,Kuaishou,44,9636615,眼睛一闭一睁快手直播十年过去了,Blink and Kuaishou livestreaming has been around for ten years
 2026-12-20,23:00,Kuaishou,45,9593926,张凌赫又唱歌了,Zhang Linghe sang again
+2026-12-20,23:00,Kuaishou,46,9577009,张国清会见伊朗副总统阿夫辛,Zhang Guoqing meets Iranian Vice President Afshin
 2026-12-20,23:00,Kuaishou,47,9552004,北京男篮轻取辽宁男篮,Beijing men's basketball easily beats Liaoning
 2026-12-20,23:00,Kuaishou,48,9523197,全锦赛男团决赛周启豪0比3于继宁,National Championships men's team final: Zhou Qihao 0-3 Yu Jining
 2026-12-20,23:00,Kuaishou,49,9509914,徐志胜获奖致谢孙千孟子义,Xu Zhisheng thanks Sun Qian and Meng Ziyi when accepting award
