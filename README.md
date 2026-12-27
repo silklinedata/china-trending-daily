@@ -54,9 +54,7 @@ Every hour is there from 2026-12-15 for Weibo and from 2026-12-19 for the other 
 
 The questions follow [Datasheets for Datasets](https://arxiv.org/abs/1803.09010).
 
-**What is left out, and by whom?** From 2026-12-26 on, nothing is left out. In the days up to 2026-12-25 we left some titles out of both sets of files: those about Chinese state leaders, the Party, or the politics of Taiwan, Hong Kong, Xinjiang and Tibet; sexual or graphic content about a private person; and private people named in an accusation, a crime or a scandal. We chose them, title by title, when we translated. This was our choice and says nothing about what a platform removed. **Do not use this dataset to measure political content or censorship.**
-
-**Can I see where a title was left out?** For the days up to 2026-12-25, in the hourly files, usually. Ranks are the platform's own, so a missing rank in an hour is a title we left out (up to 2026-12-25) or a second entry with the same title. In the daily files `position` is numbered without gaps.
+**Is anything left out?** No. Every title the platforms listed in the hours we fetched is in both sets of files, whatever its subject. Versions of this dataset published before 2026-12-27 left out some titles about politics and about private people; they are back in every file.
 
 **Why did a topic leave a list?** We cannot tell. Fading interest, ranking rules and removal look the same here.
 
