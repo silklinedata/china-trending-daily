@@ -2,7 +2,7 @@
 
 **What China searched for each day, in English.** The Weibo hot search, Douyin hot list, Zhihu hot list, Bilibili trending and Kuaishou hot list, one CSV per day, every topic with its Chinese title, an English translation, its best rank, peak heat and how many hours it stayed on the list. Every hour's list, with ranks, is in `data/hourly`.
 
-<!-- stats -->14 days, 13,103 rows, 2026-12-14 to 2026-12-27 (China dates). Updated daily.<!-- /stats -->
+<!-- stats -->15 days, 14,297 rows, 2026-12-14 to 2026-12-28 (China dates). Updated daily.<!-- /stats -->
 
 Browse the same days as web pages: [Weibo hot search in English](https://silklinedata.com/weibo-hot-search) · [all five lists by day](https://silklinedata.com/hot-search) · [微博热搜榜每日存档](https://silklinedata.com/zh/weibo-hot-search)
 
